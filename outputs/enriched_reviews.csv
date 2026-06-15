@@ -1,0 +1,11 @@
+id,review,sentiment,urgency,category,summary,latency_ms,prompt_tokens,completion_tokens
+1,Delivery was late and support never replied. I’m extremely disappointed.,Negative,High,Delivery,Customer experienced late delivery and unresponsive support,2294.73,1471,260
+2,The product quality is amazing! Very happy with my purchase.,Positive,Low,Product Quality,The customer is very happy with the product quality of their purchase.,2182.6,1472,254
+3,App keeps crashing after the latest update. I can’t even log in anymore.,Negative,High,Tech Support,"App crashes after latest update, unable to log in",2228.06,1486,311
+4,Customer service was helpful and resolved my issue within 10 minutes.,Positive,Low,Tech Support,Customer service quickly resolved an issue,2427.76,1470,314
+5,I received the wrong item and the return process is too complicated.,Negative,Medium,Product Quality,"Received wrong item, return process complicated",1497.07,1471,326
+6,The website is very fast and easy to use. Great user experience overall.,Positive,Low,Other,"The customer had a great user experience with the website, finding it fast and easy to use.",1802.73,1489,342
+7,My order arrived earlier than expected. Really impressed with the delivery speed.,Positive,Low,Delivery,Customer is impressed with the fast delivery speed of their order.,1674.47,1478,249
+8,Payment failed multiple times even though my card has sufficient balance.,Negative,High,Billing,Recurring payment failed despite sufficient card balance,1490.58,1466,260
+9,"The new update improved performance, but some features are now confusing.",Neutral,Medium,Product Quality,The new update improved performance but introduced confusing features.,2221.61,1473,264
+10,I’ve been waiting for 2 weeks and still no update on my order status.,Negative,High,Delivery,Customer is concerned about the lack of update on their order status after waiting for 2 weeks.,5646.52,1497,249

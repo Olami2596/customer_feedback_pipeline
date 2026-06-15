@@ -1,0 +1,7 @@
+pandas
+pydantic
+aiohttp
+tenacity
+python-dotenv
+scikit-learn
+groq
